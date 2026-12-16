@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-graphrag-mcp"
+version = "0.1.0"
+description = "Graph RAG over any folder of documents: knowledge graph + communities + hybrid retrieval, a LangGraph research agent, and an MCP server so Claude Desktop / Cursor can query it."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Het Patel" }]
+keywords = ["graphrag", "rag", "knowledge-graph", "langgraph", "mcp", "agents", "llm"]
+dependencies = [
+  "networkx>=3.3",
+  "numpy>=1.26",
+  "pydantic>=2.7",
+  "httpx>=0.27",
+  "mcp>=2.3,<3",
+  "langgraph>=0.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+graphrag = "graphrag_agent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/graphrag_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
