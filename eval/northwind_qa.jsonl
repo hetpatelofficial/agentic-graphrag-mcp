@@ -1,0 +1,10 @@
+{"question": "Who approved the supplier of the battery packs used in Project Kestrel?", "gold_docs": ["project-kestrel", "suppliers"], "answer_contains": "Marcus Lindqvist"}
+{"question": "Which city is the company that makes Kestrel's gripper based in?", "gold_docs": ["project-kestrel", "suppliers"], "answer_contains": "Osaka"}
+{"question": "Who does the person leading Project Kestrel report to?", "gold_docs": ["project-kestrel"], "answer_contains": "Tomás Ferreira"}
+{"question": "Which supplier took over Wren battery orders after the overheating incident?", "gold_docs": ["incidents"], "answer_contains": "Ionix Power"}
+{"question": "Who leads the team that builds the vision model used by Kestrel?", "gold_docs": ["project-kestrel", "perception-team"], "answer_contains": "Aiko Tanaka"}
+{"question": "Which client hosted the pilot where the battery pack overheated, and where?", "gold_docs": ["incidents"], "answer_contains": "Baltic Freight"}
+{"question": "What dataset is the model behind Kestrel's item detection trained on?", "gold_docs": ["project-kestrel", "perception-team"], "answer_contains": "Atlas"}
+{"question": "Who manages the person who approved Voltara Cells?", "gold_docs": ["suppliers", "company-overview"], "answer_contains": "Sofia Mendes"}
+{"question": "Which certification is a risk for the Kestrel launch and is also a 2026 roadmap theme?", "gold_docs": ["project-kestrel", "roadmap-2026"], "answer_contains": "ISO 10218"}
+{"question": "Which university partners with the team that built Lumen?", "gold_docs": ["perception-team"], "answer_contains": "University of Coimbra"}
